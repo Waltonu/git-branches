@@ -1,3 +1,3 @@
 if __name__ == "__main__":
-    print("Hello, let's chat!")
+    print("Hello, this is happy message!")
     print('2')
